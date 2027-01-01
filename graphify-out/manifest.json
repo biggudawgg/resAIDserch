@@ -1,0 +1,507 @@
+{
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\backend\\demo_server.py": {
+    "mtime": 1798783083.1064835,
+    "ast_hash": "1f97cb8392128d38b8dc9053af93d8ed",
+    "semantic_hash": "1f97cb8392128d38b8dc9053af93d8ed"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\package.json": {
+    "mtime": 1798783083.112236,
+    "ast_hash": "9febfcd0c88d8afc5b721cba4e887534",
+    "semantic_hash": "9febfcd0c88d8afc5b721cba4e887534"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\App.tsx": {
+    "mtime": 1798783083.1126819,
+    "ast_hash": "d8c58c8437c006a1e72b9b1592469f14",
+    "semantic_hash": "d8c58c8437c006a1e72b9b1592469f14"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\api\\client.ts": {
+    "mtime": 1798783083.1138253,
+    "ast_hash": "d1543defe1b47d60fa49b9f454476118",
+    "semantic_hash": "d1543defe1b47d60fa49b9f454476118"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\api\\hooks.ts": {
+    "mtime": 1798783083.1148982,
+    "ast_hash": "ed033ca647e0de732002c4394a7fe8d6",
+    "semantic_hash": "ed033ca647e0de732002c4394a7fe8d6"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\api\\prefetch.ts": {
+    "mtime": 1798783083.115897,
+    "ast_hash": "29953a10651e4deb16bcd7ffc4abf02b",
+    "semantic_hash": "29953a10651e4deb16bcd7ffc4abf02b"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\api\\types.ts": {
+    "mtime": 1798783083.115897,
+    "ast_hash": "a580bb606ee0d0089c69f22cd2075e69",
+    "semantic_hash": "a580bb606ee0d0089c69f22cd2075e69"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ActivityFeed.tsx": {
+    "mtime": 1798783083.1169074,
+    "ast_hash": "30b32265da3c36332d45802db0ad3f29",
+    "semantic_hash": "30b32265da3c36332d45802db0ad3f29"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\DeadEndCard.tsx": {
+    "mtime": 1798783083.1184032,
+    "ast_hash": "3e24d7766724252d97f3ac27389362b0",
+    "semantic_hash": "3e24d7766724252d97f3ac27389362b0"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ErrorBoundary.tsx": {
+    "mtime": 1798783083.1184032,
+    "ast_hash": "23bd7ab815e7518ec961440546b2c724",
+    "semantic_hash": "23bd7ab815e7518ec961440546b2c724"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\OnboardingChecklist.tsx": {
+    "mtime": 1798783083.1204436,
+    "ast_hash": "212e084d1773349837338508bd236717",
+    "semantic_hash": "212e084d1773349837338508bd236717"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\MetricCard.tsx": {
+    "mtime": 1798783083.1204436,
+    "ast_hash": "76c3332f721a6368f897094983308f5b",
+    "semantic_hash": "76c3332f721a6368f897094983308f5b"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\ProviderHealth.tsx": {
+    "mtime": 1798783083.1214123,
+    "ast_hash": "b0cd563be10752901d00012acc3bf73f",
+    "semantic_hash": "b0cd563be10752901d00012acc3bf73f"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\Sparkline.tsx": {
+    "mtime": 1798783083.1226523,
+    "ast_hash": "53bc5fd08c6464b32dacbd4d188c8bb3",
+    "semantic_hash": "53bc5fd08c6464b32dacbd4d188c8bb3"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\SpendByTask.tsx": {
+    "mtime": 1798783083.123834,
+    "ast_hash": "dbb8d6ac4eb2964c2307df6916a0facf",
+    "semantic_hash": "dbb8d6ac4eb2964c2307df6916a0facf"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\SpendTrend.tsx": {
+    "mtime": 1798783083.123834,
+    "ast_hash": "0be15539495aab3c492e6821a5e414e0",
+    "semantic_hash": "0be15539495aab3c492e6821a5e414e0"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\SpendingRing.tsx": {
+    "mtime": 1798783083.124902,
+    "ast_hash": "d1097cc735459997db1992a46c94a1fa",
+    "semantic_hash": "d1097cc735459997db1992a46c94a1fa"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\charts\\UptimeCard.tsx": {
+    "mtime": 1798783083.1259174,
+    "ast_hash": "5a522f3b3c107763a78c50e59592e1bd",
+    "semantic_hash": "5a522f3b3c107763a78c50e59592e1bd"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\AppShell.tsx": {
+    "mtime": 1798783083.1269135,
+    "ast_hash": "d170dc2c1d0931bf9f3f397c7d7f28d7",
+    "semantic_hash": "d170dc2c1d0931bf9f3f397c7d7f28d7"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\CommandPalette.tsx": {
+    "mtime": 1798783083.1285684,
+    "ast_hash": "92bd927235e87c27f58fe53c3ad878e6",
+    "semantic_hash": "92bd927235e87c27f58fe53c3ad878e6"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\DemoSplash.tsx": {
+    "mtime": 1798783083.1285684,
+    "ast_hash": "febb1dd66c4c4aafc97c55d1ad944e76",
+    "semantic_hash": "febb1dd66c4c4aafc97c55d1ad944e76"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\ProfileMenu.tsx": {
+    "mtime": 1798783083.1285684,
+    "ast_hash": "dd3074e566885812025bf9f0d971c6eb",
+    "semantic_hash": "dd3074e566885812025bf9f0d971c6eb"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\RouteLoader.tsx": {
+    "mtime": 1798783083.1300821,
+    "ast_hash": "112477a90d165186e368372ed25b73b1",
+    "semantic_hash": "112477a90d165186e368372ed25b73b1"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\Sidebar.tsx": {
+    "mtime": 1798783083.1310916,
+    "ast_hash": "2d30324284319576c401edf4f1d2223d",
+    "semantic_hash": "2d30324284319576c401edf4f1d2223d"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\StatusIsland.tsx": {
+    "mtime": 1798783083.1310916,
+    "ast_hash": "ea4ddd2cd818b969310a70d6222dc787",
+    "semantic_hash": "ea4ddd2cd818b969310a70d6222dc787"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\ThemeLamp.tsx": {
+    "mtime": 1798783083.1321118,
+    "ast_hash": "eb315b5b2ab6b1f5141162b1d88bf71a",
+    "semantic_hash": "eb315b5b2ab6b1f5141162b1d88bf71a"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\Topbar.tsx": {
+    "mtime": 1798783083.1321118,
+    "ast_hash": "529c8c96ac98670da12ac3924f985870",
+    "semantic_hash": "529c8c96ac98670da12ac3924f985870"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\Wordmark.tsx": {
+    "mtime": 1798783083.1336048,
+    "ast_hash": "bdf52470c40c1aa35987911a16fdb8e9",
+    "semantic_hash": "bdf52470c40c1aa35987911a16fdb8e9"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\layout\\nav.ts": {
+    "mtime": 1798783083.1336048,
+    "ast_hash": "ada403ab3ddb0b9ec01be5653b1e30d8",
+    "semantic_hash": "ada403ab3ddb0b9ec01be5653b1e30d8"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\meetings\\Transcript.tsx": {
+    "mtime": 1798783083.1346092,
+    "ast_hash": "9498120d014537bfdb8ccd84cb5b98b8",
+    "semantic_hash": "9498120d014537bfdb8ccd84cb5b98b8"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\papers\\PaperDrawer.tsx": {
+    "mtime": 1798783083.1357195,
+    "ast_hash": "7a62027a9ba13d10d7bf778cac757343",
+    "semantic_hash": "7a62027a9ba13d10d7bf778cac757343"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\research\\AgentProgress.tsx": {
+    "mtime": 1798783083.1377244,
+    "ast_hash": "9487eab8d5d9563ba22edee5d6678c64",
+    "semantic_hash": "9487eab8d5d9563ba22edee5d6678c64"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\research\\AskQuestionModal.tsx": {
+    "mtime": 1798783083.138726,
+    "ast_hash": "6ce1d0cc506462f97997f0118faabff3",
+    "semantic_hash": "6ce1d0cc506462f97997f0118faabff3"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\research\\CitedBriefing.tsx": {
+    "mtime": 1798783083.1397233,
+    "ast_hash": "d97653ae500162b0fd86b7a2d923c0d8",
+    "semantic_hash": "d97653ae500162b0fd86b7a2d923c0d8"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\research\\Pipeline.tsx": {
+    "mtime": 1798783083.1407225,
+    "ast_hash": "fa6dbbea088a2031dd48cbd7547e597f",
+    "semantic_hash": "fa6dbbea088a2031dd48cbd7547e597f"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\research\\ReviewDeck.tsx": {
+    "mtime": 1798783083.143802,
+    "ast_hash": "a14e799f76278bf434e3b3be8e5dbbb9",
+    "semantic_hash": "a14e799f76278bf434e3b3be8e5dbbb9"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\settings\\AvatarPicker.tsx": {
+    "mtime": 1798783083.1491163,
+    "ast_hash": "516bcd6d283e25f81ab35318217c5ea5",
+    "semantic_hash": "516bcd6d283e25f81ab35318217c5ea5"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\ActionSearch.tsx": {
+    "mtime": 1798783083.151126,
+    "ast_hash": "61317735e0dbb19d052fc63a69ddc529",
+    "semantic_hash": "61317735e0dbb19d052fc63a69ddc529"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Avatar.tsx": {
+    "mtime": 1798783083.1536396,
+    "ast_hash": "2dd75c903fafd87624b3742f9e05960b",
+    "semantic_hash": "2dd75c903fafd87624b3742f9e05960b"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Badge.tsx": {
+    "mtime": 1798783083.154744,
+    "ast_hash": "81a783de3eaa3ad11d8a9f0f61e814a3",
+    "semantic_hash": "81a783de3eaa3ad11d8a9f0f61e814a3"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Button.tsx": {
+    "mtime": 1798783083.1553893,
+    "ast_hash": "b8d4f67324cbab07826ed770a67e5059",
+    "semantic_hash": "b8d4f67324cbab07826ed770a67e5059"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Card.tsx": {
+    "mtime": 1798783083.156687,
+    "ast_hash": "d8a7a20bf428ab458a7bc3911505b7ab",
+    "semantic_hash": "d8a7a20bf428ab458a7bc3911505b7ab"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\CardStack.tsx": {
+    "mtime": 1798783083.158194,
+    "ast_hash": "744ea81357dc543a65f80bc310de86c0",
+    "semantic_hash": "744ea81357dc543a65f80bc310de86c0"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\CountStepper.tsx": {
+    "mtime": 1798783083.1592016,
+    "ast_hash": "0b7faa89c30c85f3eeee9609df64a578",
+    "semantic_hash": "0b7faa89c30c85f3eeee9609df64a578"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Face.tsx": {
+    "mtime": 1798783083.160202,
+    "ast_hash": "75fad1cb2463715f4238146b28ca4708",
+    "semantic_hash": "75fad1cb2463715f4238146b28ca4708"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Field.tsx": {
+    "mtime": 1798783083.1612012,
+    "ast_hash": "b4e1b9dc1b9d9c2100bc83bb8722fde5",
+    "semantic_hash": "b4e1b9dc1b9d9c2100bc83bb8722fde5"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\MarkerText.tsx": {
+    "mtime": 1798783083.1621995,
+    "ast_hash": "0dfd0f387d27dfe7f74578196484b3e4",
+    "semantic_hash": "0dfd0f387d27dfe7f74578196484b3e4"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Menu.tsx": {
+    "mtime": 1798783083.1633797,
+    "ast_hash": "945e82fe7e8f79ad297b713a1e24f713",
+    "semantic_hash": "945e82fe7e8f79ad297b713a1e24f713"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Meter.tsx": {
+    "mtime": 1798783083.1633797,
+    "ast_hash": "d48bae5912dcf9a2ab7a2c9349a31353",
+    "semantic_hash": "d48bae5912dcf9a2ab7a2c9349a31353"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\Modal.tsx": {
+    "mtime": 1798783083.1633797,
+    "ast_hash": "be7c37bd49c4bd1c2d1ae9008c102d74",
+    "semantic_hash": "be7c37bd49c4bd1c2d1ae9008c102d74"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\NotificationStack.tsx": {
+    "mtime": 1798783083.165897,
+    "ast_hash": "10696ac2a56cb7cc8020331968bf3137",
+    "semantic_hash": "10696ac2a56cb7cc8020331968bf3137"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\PageHeader.tsx": {
+    "mtime": 1798783083.1664207,
+    "ast_hash": "0bcc59b8c2679540f2580c23f3d53160",
+    "semantic_hash": "0bcc59b8c2679540f2580c23f3d53160"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\ProviderChip.tsx": {
+    "mtime": 1798783083.1664207,
+    "ast_hash": "9c155b204301bf5cd2c80b8c910f459c",
+    "semantic_hash": "9c155b204301bf5cd2c80b8c910f459c"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\ScrollIndex.tsx": {
+    "mtime": 1798783083.167557,
+    "ast_hash": "bdff1c0ff3567e803ac662d717ef319f",
+    "semantic_hash": "bdff1c0ff3567e803ac662d717ef319f"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\SmoothTabs.tsx": {
+    "mtime": 1798783083.167557,
+    "ast_hash": "95c6fb120c5afb5179ec05e741f5183c",
+    "semantic_hash": "95c6fb120c5afb5179ec05e741f5183c"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\StatTile.tsx": {
+    "mtime": 1798783083.1694725,
+    "ast_hash": "09d066a95ff6e2a3b874bd169c418526",
+    "semantic_hash": "09d066a95ff6e2a3b874bd169c418526"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\States.tsx": {
+    "mtime": 1798783083.1708648,
+    "ast_hash": "3207e1d80407866fccc7b37b0aac04aa",
+    "semantic_hash": "3207e1d80407866fccc7b37b0aac04aa"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\StatusBadges.tsx": {
+    "mtime": 1798783083.1718714,
+    "ast_hash": "1989ff8f2c421de7d457bbd19afa28e2",
+    "semantic_hash": "1989ff8f2c421de7d457bbd19afa28e2"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\UndoButton.tsx": {
+    "mtime": 1798783083.1728706,
+    "ast_hash": "200c3051155f1812722f254e296d8cdb",
+    "semantic_hash": "200c3051155f1812722f254e296d8cdb"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\components\\ui\\WidgetGrid.tsx": {
+    "mtime": 1798783083.1738718,
+    "ast_hash": "1f49b9b2cf1425d8695623e43ab2e789",
+    "semantic_hash": "1f49b9b2cf1425d8695623e43ab2e789"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\cx.ts": {
+    "mtime": 1798783083.176211,
+    "ast_hash": "33237a7c6462564c0b552c2f0135b781",
+    "semantic_hash": "33237a7c6462564c0b552c2f0135b781"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\demoSplash.ts": {
+    "mtime": 1798783083.176211,
+    "ast_hash": "d0504ad02c4ef4d08f65c592e295ecd0",
+    "semantic_hash": "d0504ad02c4ef4d08f65c592e295ecd0"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\faces.ts": {
+    "mtime": 1798783083.1774905,
+    "ast_hash": "0fadb1060f2c754f922fb4e708075e8c",
+    "semantic_hash": "0fadb1060f2c754f922fb4e708075e8c"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\format.ts": {
+    "mtime": 1798783083.1779978,
+    "ast_hash": "f789b9a0e6476496283a0924a0baf9cc",
+    "semantic_hash": "f789b9a0e6476496283a0924a0baf9cc"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\hooks.ts": {
+    "mtime": 1798783083.1790066,
+    "ast_hash": "569215a9674529f24d4be09f00c19f1e",
+    "semantic_hash": "569215a9674529f24d4be09f00c19f1e"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\links.ts": {
+    "mtime": 1798783083.1810567,
+    "ast_hash": "f0ba989955aa89adf421e24540c20d93",
+    "semantic_hash": "f0ba989955aa89adf421e24540c20d93"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\onboarding.ts": {
+    "mtime": 1798783083.1824732,
+    "ast_hash": "66282c58fdf234c44f355a57c8ed3ac5",
+    "semantic_hash": "66282c58fdf234c44f355a57c8ed3ac5"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\providers.ts": {
+    "mtime": 1798783083.1836162,
+    "ast_hash": "879e2ee592f2392c518ce68ec609d257",
+    "semantic_hash": "879e2ee592f2392c518ce68ec609d257"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\theme.tsx": {
+    "mtime": 1798783083.1836162,
+    "ast_hash": "76304dd13fa9069013206a36cc9f2f19",
+    "semantic_hash": "76304dd13fa9069013206a36cc9f2f19"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\lib\\ui.tsx": {
+    "mtime": 1798783083.1836162,
+    "ast_hash": "2ee4e2be9f245161a147112d1742e731",
+    "semantic_hash": "2ee4e2be9f245161a147112d1742e731"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\main.tsx": {
+    "mtime": 1798783083.1864345,
+    "ast_hash": "ba4c49a1e3925fb1ffc0123de5525e6e",
+    "semantic_hash": "ba4c49a1e3925fb1ffc0123de5525e6e"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Beliefs.tsx": {
+    "mtime": 1798783083.1864345,
+    "ast_hash": "bf88358e5cf3490229069575aff090ee",
+    "semantic_hash": "bf88358e5cf3490229069575aff090ee"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\DeadEnds.tsx": {
+    "mtime": 1798783083.1864345,
+    "ast_hash": "87c99a92ae971407a5847eadca2f6d07",
+    "semantic_hash": "87c99a92ae971407a5847eadca2f6d07"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Library.tsx": {
+    "mtime": 1798783083.189955,
+    "ast_hash": "92a919f3c99452ebcdf87299a37f6da6",
+    "semantic_hash": "92a919f3c99452ebcdf87299a37f6da6"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\MeetingDetail.tsx": {
+    "mtime": 1798783083.189955,
+    "ast_hash": "a349abef85d238dc8b12b07d90243d38",
+    "semantic_hash": "a349abef85d238dc8b12b07d90243d38"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Meetings.tsx": {
+    "mtime": 1798783083.191887,
+    "ast_hash": "7f51104be5a428da5ea84d58d0f748d2",
+    "semantic_hash": "7f51104be5a428da5ea84d58d0f748d2"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\NotFound.tsx": {
+    "mtime": 1798783083.191887,
+    "ast_hash": "df4b4c7e0bd111a1abec28c41eab34a3",
+    "semantic_hash": "df4b4c7e0bd111a1abec28c41eab34a3"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Overview.tsx": {
+    "mtime": 1798783083.191887,
+    "ast_hash": "45385190b98715677af2543a9d27a7dd",
+    "semantic_hash": "45385190b98715677af2543a9d27a7dd"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Providers.tsx": {
+    "mtime": 1798783083.191887,
+    "ast_hash": "5948243e8bd8ed6118e4078909fd3f1c",
+    "semantic_hash": "5948243e8bd8ed6118e4078909fd3f1c"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\QuestionDetail.tsx": {
+    "mtime": 1798783083.191887,
+    "ast_hash": "158ba08eff25f81d41e8f7f2739b119c",
+    "semantic_hash": "158ba08eff25f81d41e8f7f2739b119c"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Research.tsx": {
+    "mtime": 1798783083.1972792,
+    "ast_hash": "db751d304cc6befa3a398475452abe70",
+    "semantic_hash": "db751d304cc6befa3a398475452abe70"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\pages\\Settings.tsx": {
+    "mtime": 1798783083.1985457,
+    "ast_hash": "c655525be3c354d5a210121db4a66a32",
+    "semantic_hash": "c655525be3c354d5a210121db4a66a32"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\src\\vite-env.d.ts": {
+    "mtime": 1798783083.2087078,
+    "ast_hash": "8f68c27c3fc38817b2726b20e2d4f1ee",
+    "semantic_hash": "8f68c27c3fc38817b2726b20e2d4f1ee"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\tsconfig.json": {
+    "mtime": 1798783083.2087078,
+    "ast_hash": "7a931cf665b999dd157ba517f5cbd820",
+    "semantic_hash": "7a931cf665b999dd157ba517f5cbd820"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\tsconfig.node.json": {
+    "mtime": 1798783083.2108767,
+    "ast_hash": "281e378713152cccc7860c818db55849",
+    "semantic_hash": "281e378713152cccc7860c818db55849"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\vercel.json": {
+    "mtime": 1798783083.2108767,
+    "ast_hash": "741c114bde0e1cdb33c032f4f2d745cd",
+    "semantic_hash": "741c114bde0e1cdb33c032f4f2d745cd"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\vite.config.ts": {
+    "mtime": 1798783083.2118087,
+    "ast_hash": "5e32f8ad74538def094480d2be9a6dd5",
+    "semantic_hash": "5e32f8ad74538def094480d2be9a6dd5"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\infrastructure\\alloydb-setup.sh": {
+    "mtime": 1798783083.2123127,
+    "ast_hash": "4325e33fa5844be9338682aad1618aa9",
+    "semantic_hash": "4325e33fa5844be9338682aad1618aa9"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\.github\\workflows\\keep-warm.yml": {
+    "mtime": 1798783083.099703,
+    "ast_hash": "85b6294e98b91245e3dcc1203f104b86",
+    "semantic_hash": "85b6294e98b91245e3dcc1203f104b86"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\README.md": {
+    "mtime": 1798783083.101551,
+    "ast_hash": "0aba68a2f21bd8bd5d2b980a7dbf8a8a",
+    "semantic_hash": "0aba68a2f21bd8bd5d2b980a7dbf8a8a"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\backend\\cloudbuild.yaml": {
+    "mtime": 1798783083.1049886,
+    "ast_hash": "18d09fc2a37b0dfee3bbf02c13faa86a",
+    "semantic_hash": "18d09fc2a37b0dfee3bbf02c13faa86a"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\backend\\requirements.txt": {
+    "mtime": 1798783083.1064835,
+    "ast_hash": "761be48f1faf93de1ca0fda2e83f104f",
+    "semantic_hash": "761be48f1faf93de1ca0fda2e83f104f"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\docker-compose.yml": {
+    "mtime": 1798783083.1064835,
+    "ast_hash": "523e500ff15964c88bd53970298fce8e",
+    "semantic_hash": "523e500ff15964c88bd53970298fce8e"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\frontend\\index.html": {
+    "mtime": 1798783083.1079907,
+    "ast_hash": "836d0861ca81b25b2e6de16349d79536",
+    "semantic_hash": "836d0861ca81b25b2e6de16349d79536"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\beliefs.png": {
+    "mtime": 1798783083.2143424,
+    "ast_hash": "c027974c8c4a2de637281e2c54873dfc",
+    "semantic_hash": "c027974c8c4a2de637281e2c54873dfc"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\mobile.png": {
+    "mtime": 1798783083.2143424,
+    "ast_hash": "ca3a267c17f0b33c5aab8aeb396c5788",
+    "semantic_hash": "ca3a267c17f0b33c5aab8aeb396c5788"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\overview-dark.png": {
+    "mtime": 1798783083.2143424,
+    "ast_hash": "33c4713fd8089f017b9e66b24248f2fb",
+    "semantic_hash": "33c4713fd8089f017b9e66b24248f2fb"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\overview.png": {
+    "mtime": 1798783083.2224257,
+    "ast_hash": "6abdded26390c6005bd8dd8c4a49dfe9",
+    "semantic_hash": "6abdded26390c6005bd8dd8c4a49dfe9"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\providers.png": {
+    "mtime": 1798783083.2240293,
+    "ast_hash": "69055ec03d5c462c9b9d33ee248a11ee",
+    "semantic_hash": "69055ec03d5c462c9b9d33ee248a11ee"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\question.png": {
+    "mtime": 1798783083.2262,
+    "ast_hash": "09357e4a161a12162393010860afb7ff",
+    "semantic_hash": "09357e4a161a12162393010860afb7ff"
+  },
+  "C:\\Users\\vivek\\graphify-workspace\\resAIDserch\\pics\\research.png": {
+    "mtime": 1798783083.2277493,
+    "ast_hash": "efea8ad210979ee948d29dd317e1bdd7",
+    "semantic_hash": "efea8ad210979ee948d29dd317e1bdd7"
+  }
+}
