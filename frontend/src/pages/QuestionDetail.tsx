@@ -190,6 +190,13 @@ export function QuestionDetail() {
           )}
         </div>
 
+        {q.run && (running || q.run.status === 'completed' || q.run.status === 'failed') && (
+          <section data-section={running ? 'Live run' : 'Execution log'} className="agent-section">
+            {running && q.findings && <p className="muted">The findings below are from the previous run until this one finishes.</p>}
+            <AgentProgress key={q.run.id} run={q.run} />
+          </section>
+        )}
+
         {q.run && (
           <Card title="Research pipeline" section="Pipeline" description={pipelineDescription(q.run)} actions={<RunTotals run={q.run} />}>
             <PipelineTracker key={q.run.id} run={q.run} />
@@ -221,21 +228,6 @@ export function QuestionDetail() {
           />
         )}
 
-        {q.run && (running || q.run.status === 'completed' || q.run.status === 'failed') && (
-          <Card
-            section={running ? 'Live run' : 'Execution log'}
-            title={running ? 'The agent is working' : q.run.status === 'failed' ? 'Run stopped' : 'Run finished'}
-            description={
-              running
-                ? q.findings
-                  ? 'The findings below are from the previous run until this one finishes.'
-                  : 'The briefing, evidence, contradictions and a draft belief appear when the run finishes.'
-                : q.run.status === 'failed' ? 'Check the failed stage before retrying.' : 'Inspect provider choices and skipped stages.'
-            }
-          >
-            <AgentProgress run={q.run} />
-          </Card>
-        )}
 
         {q.findings && (
           <div className="detail-grid">
