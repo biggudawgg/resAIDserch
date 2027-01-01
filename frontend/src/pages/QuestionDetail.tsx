@@ -56,7 +56,7 @@ export function QuestionDetail() {
   const openPaper = useOpenPaper()
   const { toast } = useUI()
   const [confirmDelete, setConfirmDelete] = useState(false)
-  const [watchedRun, setWatchedRun] = useState<string | null>(null)
+
 
   const rerun = useApiMutation((provider: ProviderId | null) => api.rerun(id as string, provider))
   const archive = useApiMutation((archived: boolean) => api.updateQuestion(id as string, { archived }))
@@ -83,8 +83,8 @@ export function QuestionDetail() {
   }
 
   const running = q.status === 'running'
-  // A run watched live on this page stays as a folded summary after it finishes, instead of vanishing.
-  if (running && q.run && watchedRun !== q.run.id) setWatchedRun(q.run.id)
+
+
   const startRun = (provider: ProviderId | null) =>
     rerun.mutate(provider, {
       onSuccess: () =>
@@ -221,16 +221,16 @@ export function QuestionDetail() {
           />
         )}
 
-        {q.run && (running || watchedRun === q.run.id) && (
+        {q.run && (running || q.run.status === 'completed' || q.run.status === 'failed') && (
           <Card
-            section="Live run"
-            title={running ? 'The agent is working' : 'Run finished'}
+            section={running ? 'Live run' : 'Execution log'}
+            title={running ? 'The agent is working' : q.run.status === 'failed' ? 'Run stopped' : 'Run finished'}
             description={
               running
                 ? q.findings
                   ? 'The findings below are from the previous run until this one finishes.'
                   : 'The briefing, evidence, contradictions and a draft belief appear when the run finishes.'
-                : 'The findings below are from this run.'
+                : q.run.status === 'failed' ? 'Check the failed stage before retrying.' : 'Inspect provider choices and skipped stages.'
             }
           >
             <AgentProgress run={q.run} />

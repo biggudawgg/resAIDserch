@@ -2972,3 +2972,16 @@ ol.transcript-lines {
     transition: none;
   }
 }
+
+.aload-header {flex-wrap:wrap}
+.aload-header .aload-meta {flex-shrink:1; white-space:normal}
+.aload-step-head {flex-wrap:wrap}
+.aload-step .aload-label {overflow-wrap:anywhere; white-space:normal}
+.run-details {font-size:0.84rem; margin-top:5px; line-height:1.65; overflow-wrap:anywhere}
+.run-details summary {cursor:pointer; width:fit-content; font-weight:600}
+.run-details p {margin:4px 0; border-inline-start:2px solid currentColor; padding-left:12px}
+.run-fallback {display:inline-block; margin-left:6px; padding:0 6px; border:1px solid currentColor; border-radius:5px; font-size:0.8em}
+
+.cite-open-paper {display:inline-grid;place-items:center;vertical-align:middle;inline-size:28px;block-size:28px;background:none;color:var(--text-2);border:none;border-radius:6px;cursor:pointer}
+.cite-open-paper:hover,.cite-open-paper:focus-visible {color:var(--text);outline:2px solid var(--focus)}
+@media(pointer:coarse){.cite-open-paper {inline-size:40px;block-size:40px}}

@@ -265,6 +265,13 @@ export function CitedBriefing({ text, claims }: { text: string; claims: Claim[] 
               {chipLabel(first)}
               {cite.length > 1 && <span className="cite-more">+{cite.length - 1}</span>}
             </button>
+            {cite.length === 1 && first.paper && (
+              <button type="button" className="cite-open-paper"
+                title="Open paper" aria-label={`Open paper for claim ${cite[0] + 1}: ${first.paper.title}`}
+                onClick={() => { hide(true); if (first.paper) openPaper(first.paper.id) }}>
+                <FileText size={14} aria-hidden />
+              </button>
+            )}
           </span>
         </span>
       )
@@ -396,7 +403,7 @@ export function CitedBriefing({ text, claims }: { text: string; claims: Claim[] 
                           <span className="cite-list-text">{claim.text}</span>
                           <span className="cite-list-paper">
                             <FileText aria-hidden />
-                            {chipLabel(claim)}
+                            {claim.paper ? chipLabel(claim) : 'No paper linked'}
                           </span>
                         </button>
                       </li>

@@ -7,7 +7,7 @@
  * Changes from the original: steps come from the run the API reports (its seven pipeline steps), and each step's
  * log lines are what actually happened: which provider it was routed to and why, any fallback, and the result. Step
  * times and the elapsed clock use the server's timestamps instead of timing on the client, so a page opened mid-run
- * shows the real figures. A skipped step reads as done. The demo loop is left out; styling uses CSS classes.
+ * shows the real figures. Skipped stages retain their own outcome. The demo loop is left out; styling uses CSS classes.
  * The step icons, the filling rail, the scrolling log, the wave on the running label and the fold-away on
  * completion are unchanged.
  */
@@ -18,18 +18,19 @@ import type { RunDetail, RunStep } from '../../api/types'
 import { cx } from '../../lib/cx'
 import { providerLabel } from '../../lib/providers'
 
-type Status = 'pending' | 'running' | 'done' | 'error'
+type Status = 'skipped' | 'pending' | 'running' | 'done' | 'error'
 
 const EASE_OUT = [0.23, 1, 0.32, 1] as const
 const LINE_HEIGHT = 22
 const VISIBLE_LINES = 3
 
 const statusOf = (step: RunStep): Status =>
-  step.status === 'failed' ? 'error' : step.status === 'done' || step.status === 'skipped' ? 'done' : step.status
+  step.status === 'failed' ? 'error' : step.status
 
 /** What a step did, as log lines: where it was routed, why, any fallback, and the result once there is one. */
 function logOf(step: RunStep): string[] {
   const lines: string[] = []
+  if (step.status === 'skipped') return [step.detail || step.routeReason || 'No reason recorded.']
   if (step.fallbackFrom) lines.push(`${providerLabel(step.fallbackFrom)} failed, retrying on the fallback`)
   if (step.routedTo) lines.push(`routed to ${providerLabel(step.routedTo)}${step.model ? ` · ${step.model}` : ''}`)
   else if (step.executor === 'arxiv') lines.push('querying the arXiv API')
@@ -72,6 +73,7 @@ function StepIcon({ status }: { status: Status }) {
           key={status}
           transition={{ duration: 0.18, ease: EASE_OUT }}
         >
+          {status === 'skipped' && <span aria-hidden>–</span>}
           {status === 'pending' && <span className="aload-dot" />}
           {status === 'running' && (
             <svg aria-hidden className="aload-spin" fill="none" viewBox="0 0 16 16">
@@ -151,7 +153,7 @@ function StepRow({ step, isLast }: { step: RunStep; isLast: boolean }) {
       {/* The rail between icons fills in as each step completes. */}
       {!isLast && (
         <span aria-hidden className="aload-rail">
-          <span className={cx('aload-rail-fill', status === 'done' && 'is-filled')} />
+          <span className={cx('aload-rail-fill', (status === 'done' || status === 'skipped') && 'is-filled')} />
         </span>
       )}
       <StepIcon status={status} />
@@ -168,7 +170,8 @@ function StepRow({ step, isLast }: { step: RunStep; isLast: boolean }) {
             ) : (
               step.label
             )}
-            {step.status === 'skipped' && <span className="aload-skipped"> · skipped</span>}
+            {status !== 'running' && <span className="aload-skipped"> · {status === 'error' ? 'failed' : status}</span>}
+            {step.fallbackFrom && <span className="run-fallback">fallback</span>}
           </p>
           {status !== 'pending' && status !== 'running' && step.durationMs !== null && (
             <motion.span animate={{ opacity: 1 }} className="aload-time" initial={{ opacity: 0 }} transition={{ duration: 0.2, ease: EASE_OUT }}>
@@ -177,6 +180,12 @@ function StepRow({ step, isLast }: { step: RunStep; isLast: boolean }) {
           )}
         </div>
         {status === 'running' && lines.length > 0 && <StepLog lines={lines} />}
+        {status !== 'running' && status !== 'pending' && lines.length > 0 && (
+          <details className="run-details">
+            <summary>{step.routedTo ? providerLabel(step.routedTo) : 'Stage details'}</summary>
+            {lines.map((line, index) => <p key={index}>{line}</p>)}
+          </details>
+        )}
         {status === 'error' && step.detail && <p className="aload-error-text">{step.detail}</p>}
       </div>
     </li>
@@ -203,7 +212,7 @@ export function AgentProgress({ run }: { run: RunDetail }) {
 
   let title = 'Getting ready'
   if (failed || run.status === 'failed') title = `Stopped at: ${failed?.label ?? 'a step'}`
-  else if (isDone) title = `Worked for ${formatClock(seconds)}`
+  else if (isDone) title = `Completed in ${formatClock(seconds)}`
   else if (running) title = running.label
 
   return (
@@ -215,10 +224,13 @@ export function AgentProgress({ run }: { run: RunDetail }) {
           {isActive && <span className="aload-meta">{formatClock(seconds)}</span>}
           {isActive && (
             <span className="aload-meta">
-              · step {Math.min(steps.length, steps.filter((s) => statusOf(s) === 'done').length + 1)} of {steps.length}
+              · step {Math.min(steps.length, steps.filter((s) => s.status === 'done' || s.status === 'skipped').length + 1)} of {steps.length}
             </span>
           )}
-          {isDone && <span className="aload-meta">· {steps.length} steps</span>}
+          {!isActive && <span className="aload-meta">
+            {steps.filter(s => s.status === 'done').length} done · {steps.filter(s => s.status === 'skipped').length} skipped
+            {steps.some(s => s.fallbackFrom) && ` · ${steps.filter(s => s.fallbackFrom).length} via fallback`}
+          </span>}
           <ChevronDown aria-hidden className={cx('aload-chevron', isOpen && 'is-open')} />
         </button>
 
